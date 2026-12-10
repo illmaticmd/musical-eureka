@@ -4,7 +4,8 @@ on:
   schedule:
     - cron: '0 * * * *'   # Runs every hour
   workflow_dispatch:        # Manual trigger anytime
-
+permissions:
+  contents: read
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
